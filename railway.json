@@ -15,6 +15,13 @@
       "deploy": {
         "cronSchedule": null
       }
+    },
+    "production": {
+      "deploy": {
+        "cronSchedule": null,
+        "startCommand": "/bin/true",
+        "restartPolicyType": "NEVER"
+      }
     }
   }
 }
